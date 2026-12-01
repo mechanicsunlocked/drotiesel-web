@@ -27,3 +27,11 @@ Text marked with `class="todo"` is not final. The file `CNAME` sets the domain d
 
 The logo files are in `assets/partners/`. A brand without a logo file shows its name as text
 (Abbey Bike Tools at this time: put the file there and replace the text tile in `index.html`).
+
+## Price list
+
+`price-list.pdf` is made from `tools/price-list.html`. After a change, build it again:
+
+```bash
+chromium --headless --no-pdf-header-footer --print-to-pdf=price-list.pdf "file://$PWD/tools/price-list.html"
+```
