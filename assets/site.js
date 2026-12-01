@@ -43,16 +43,3 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   draw(window.scrollY || 0);
 })();
-
-// Contact form: builds an email in the visitor's mail program. Nothing is sent from this page.
-(function () {
-  var form = document.getElementById('mailform');
-  if (!form) return;
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = form.elements.name.value.trim(), text = form.elements.body.value.trim();
-    var to = form.getAttribute('action').replace(/\?.*$/, '');
-    window.location.href = to + '?subject=' + encodeURIComponent('Wheel inquiry from ' + name) +
-      '&body=' + encodeURIComponent(text + '\n\n' + name);
-  });
-})();

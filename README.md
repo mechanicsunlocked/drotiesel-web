@@ -25,6 +25,5 @@ Text marked with `class="todo"` is not final. The file `CNAME` sets the domain d
 
 ## Brand logos
 
-Put the official logo files (from each brand's dealer or press kit, with their permission) in
-`assets/partners/` as `hope.svg`, `dt-swiss.svg`, `sapim.svg`, `park-tool.svg`,
-`abbey-bike-tools.svg`, `wheel-fanatyk.svg`. Until then the section shows the names as text.
+The logo files are in `assets/partners/`. A brand without a logo file shows its name as text
+(Abbey Bike Tools at this time: put the file there and replace the text tile in `index.html`).
