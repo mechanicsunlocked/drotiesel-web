@@ -21,7 +21,7 @@ Push to `main`. GitHub Pages serves the repository root.
 - `assets/fonts/`: Archivo and IBM Plex (SIL Open Font License), served from this site
 - `assets/img/`: the Drotiesel donkey, icons and the link preview image
 
-Text marked with `class="todo"` must be filled in before the domain goes live.
+Text marked with `class="todo"` is not final. The file `CNAME` sets the domain drotiesel.lu.
 
 ## Brand logos
 
